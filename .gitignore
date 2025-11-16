@@ -1,0 +1,6 @@
+node_modules/
+progress.json
+package-lock.json
+skipped.log
+**/*.exe
+**/*.zip
